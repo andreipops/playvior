@@ -158,8 +158,8 @@ Initial public release.
   resulting release. See `packaging/README.md` for details and local build
   instructions.
 
-[0.1.4]: https://github.com/animizm/Playvior/releases/tag/v0.1.4
-[0.1.3]: https://github.com/animizm/Playvior/releases/tag/v0.1.3
-[0.1.2]: https://github.com/animizm/Playvior/releases/tag/v0.1.2
-[0.1.1]: https://github.com/animizm/Playvior/releases/tag/v0.1.1
-[0.1.0]: https://github.com/animizm/Playvior/releases/tag/v0.1.0
+[0.1.4]: https://github.com/animizm/playvior/releases/tag/v0.1.4
+[0.1.3]: https://github.com/animizm/playvior/releases/tag/v0.1.3
+[0.1.2]: https://github.com/animizm/playvior/releases/tag/v0.1.2
+[0.1.1]: https://github.com/animizm/playvior/releases/tag/v0.1.1
+[0.1.0]: https://github.com/animizm/playvior/releases/tag/v0.1.0

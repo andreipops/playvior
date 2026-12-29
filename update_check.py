@@ -9,8 +9,8 @@ import re
 
 import requests
 
-LATEST_RELEASE_API = "https://api.github.com/repos/animizm/Playvior/releases/latest"
-RELEASES_PAGE = "https://github.com/animizm/Playvior/releases/latest"
+LATEST_RELEASE_API = "https://api.github.com/repos/animizm/playvior/releases/latest"
+RELEASES_PAGE = "https://github.com/animizm/playvior/releases/latest"
 
 
 def _parse_version(text):

@@ -16,9 +16,9 @@
     </p>
   </description>
   <launchable type="desktop-id">playvior.desktop</launchable>
-  <url type="homepage">https://github.com/animizm/Playvior</url>
-  <url type="bugtracker">https://github.com/animizm/Playvior/issues</url>
-  <url type="vcs-browser">https://github.com/animizm/Playvior</url>
+  <url type="homepage">https://github.com/animizm/playvior</url>
+  <url type="bugtracker">https://github.com/animizm/playvior/issues</url>
+  <url type="vcs-browser">https://github.com/animizm/playvior</url>
   <categories>
     <category>AudioVideo</category>
     <category>Utility</category>

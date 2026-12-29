@@ -21,7 +21,7 @@
 
 #define MyAppName "Playvior"
 #define MyAppPublisher "Scott Atkins"
-#define MyAppURL "https://github.com/animizm/Playvior"
+#define MyAppURL "https://github.com/animizm/playvior"
 #define MyAppCopyright "Copyright (C) 2026 Scott Atkins"
 
 [Setup]
